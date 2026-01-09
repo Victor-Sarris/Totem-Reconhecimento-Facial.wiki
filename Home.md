@@ -1,5 +1,3 @@
-# Bem-vindo à Wiki do Projeto Totem-Reconhecimento-Facial
-
 ## 🎯 Sobre o Projeto
 O **Totem-Reconhecimento-Facial** é um sistema de controle de acesso inteligente desenvolvido para modernizar e agilizar a entrada de pessoas no **Instituto Afeto**. O projeto utiliza técnicas avançadas de Visão Computacional e Inteligência Artificial para realizar a verificação de identidade de forma rápida e segura.
 
