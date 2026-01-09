@@ -24,7 +24,7 @@ Utilização de um display (ex: LCD 7" IPS) para feedback visual ao usuário (in
 ## 🚀 Tecnologias Envolvidas
 * **Linguagem:** Python / C++ (para o ESP32)
 * **IA & Visão Computacional:** Redes Neurais Convolucionais (CNN) para geração de *face embeddings*.
-* **Bibliotecas:** (Sugestão: dlib, face_recognition, OpenCV, TensorFlow - *ajuste conforme o que você usou de fato*).
+* **Bibliotecas:** (dlib, face_recognition, OpenCV, requests e etc).
 
 ## 📋 Funcionalidades
 * Cadastro e gerenciamento de usuários.
