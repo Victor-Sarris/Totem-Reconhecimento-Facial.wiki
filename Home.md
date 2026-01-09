@@ -9,15 +9,19 @@ A arquitetura do projeto é híbrida, combinando o poder de processamento de um 
 ### Principais Componentes:
 
 #### 1. Labrador 32-Bits (Core de Processamento)
+
 Responsável por rodar os algoritmos de reconhecimento facial, gerenciar o banco de dados e controlar a lógica de acesso.
 ![Labrador 32 Bits](https://cdn.oceanserver.com.br/lojas/caninosloucos/uploads_produto/produto-634dbf5e12614.jpg)
 
 #### 2. ESP32-CAM (Captura de Imagem)
+
 Módulo compacto utilizado para capturar as imagens dos usuários e transmiti-las para o processamento central.
 ![ESP32-CAM](https://imgs.search.brave.com/8PEYC7iWb5kUWnyLFmmanPbLzRSrFiwVr0HKx2WfpuA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YXdzbGkuY29tLmJy/LzYwMHgxMDAwLzc4/Lzc4MTUwL3Byb2R1/dG8vNDgyNTA2OTMv/YTE5NTI5NzI4Ny5q/cGc)
 
 #### 3. Interface Visual
+
 Utilização de um display (ex: LCD 7" IPS) para feedback visual ao usuário (instruções de posicionamento, confirmação de acesso, etc.).
+![alt](https://down-br.img.susercontent.com/file/e48eb0d01492b174359041e174be9d84@resize_w900_nl.webp)
 
 ## 🚀 Tecnologias Envolvidas
 * **Linguagem:** Python / C++ (para o ESP32)
